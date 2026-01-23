@@ -1,3 +1,3 @@
-def call(String image) {
-    sh "docker build -t ${image} ."
+def call(String IMAGE_NAME) {
+    sh "docker build -t ${IMAGE_NAME} ."
 }
